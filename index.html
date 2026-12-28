@@ -45,7 +45,7 @@ const h=(t,p={},...c)=>{const e=Object.assign(document.createElement(t),p);e.app
 let db,assets,dl,sample,items=[],loaded=false,appUrl="",view="list",cur=null,sel=new Set(),F={q:"",cat:"",room:"",cond:""};
 const say=t=>{$("msg").textContent=t;$("msg").hidden=!t};
 // ===== ISI DENGAN URL WEB APP APPS SCRIPT (berakhiran /exec) =====
-const API_URL="";
+const API_URL="https://script.google.com/macros/s/AKfycbw_IUILj2L7S-KC4vrpcIjwrIrAVTrCETiMW7uxM9IihiyrPdp_UA6pBshLvMxAwhtc/exec";
 let pin=localGet("pin"),notify=()=>{},cache=new Map();
 async function api(action,body={}){
   const r=await fetch(API_URL,{method:"POST",body:JSON.stringify({...body,action,pin})});
